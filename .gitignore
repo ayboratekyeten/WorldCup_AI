@@ -1,0 +1,8 @@
+# Git'in takip etmemesi gerekenler
+.venv/
+__pycache__/
+*.pyc
+data/*.csv
+models/*.pkl
+.vscode/
+worldcup_ai.log
