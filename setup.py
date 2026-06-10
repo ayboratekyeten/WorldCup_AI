@@ -1,0 +1,22 @@
+from setuptools import setup, find_packages
+
+setup(
+    name="worldcup_ai",
+    version="1.0.0",
+    packages=find_packages(),
+    install_requires=[
+        "pandas>=2.0.0",
+        "numpy>=1.24.0",
+        "scikit-learn>=1.3.0",
+        "joblib>=1.3.0",
+        "lightgbm>=4.0.0",
+        "streamlit>=1.30.0",
+        "shap>=0.42.1",
+        "matplotlib>=3.8.0",
+        "requests>=2.31.0",
+        "beautifulsoup4>=4.12.0",
+        "pytest>=7.4.0",
+        "fastapi>=0.100.0",
+        "uvicorn>=0.23.0"
+    ],
+)

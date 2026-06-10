@@ -1,0 +1,13 @@
+README.md
+setup.py
+WorldCup_AI.egg-info/PKG-INFO
+WorldCup_AI.egg-info/SOURCES.txt
+WorldCup_AI.egg-info/dependency_links.txt
+WorldCup_AI.egg-info/requires.txt
+WorldCup_AI.egg-info/top_level.txt
+src/__init__.py
+src/data_loader.py
+src/features.py
+src/predictor.py
+src/train.py
+tests/test_pipeline.py

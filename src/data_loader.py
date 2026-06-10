@@ -25,7 +25,9 @@ def load_and_clean_data():
     df = df.dropna(subset=['home_score', 'away_score'])
     
     # Diğer sütunlardaki eksiklikleri (eğer varsa) zaman serisi mantığıyla "ileri/geri doldurma" ile tamamla
-    df = df.ffill().bfill()
+    # Sadece sayısal sütunlarda zaman serisi dolgusu yap, kategorik verileri bozma!
+    numeric_cols = df.select_dtypes(include=[np.number]).columns
+    df[numeric_cols] = df[numeric_cols].ffill().bfill()
     
     # 3. Güvenli Nötr Saha Dönüşümü (Rehber: Madde 1 Çözümü)
     df['is_neutral'] = pd.to_numeric(df['neutral'], errors='coerce').fillna(0).astype(int)

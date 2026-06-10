@@ -11,7 +11,6 @@ SRC_DIR = BASE_DIR / "src"
 # DİZİNLERİ OTOMATİK OLUŞTUR (Madde 6 ve Öneri 2 Çözümü)
 DATA_DIR.mkdir(parents=True, exist_ok=True)
 MODELS_DIR.mkdir(parents=True, exist_ok=True)
-SRC_DIR.mkdir(parents=True, exist_ok=True)
 
 # Dosya Yolları
 RAW_DATA = DATA_DIR / "raw.csv"
