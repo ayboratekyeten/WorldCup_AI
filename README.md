@@ -1,4 +1,4 @@
-# 🏆 WorldCup_AI: Quantitative Football Prediction Engine
+#  WorldCup_AI: Quantitative Football Prediction Engine
 
 WorldCup_AI, uluslararası futbol maçlarının sonuçlarını (1X2) makine öğrenmesi ve kantitatif analiz yöntemleriyle simüle eden, veri sızıntısından (data leakage) tamamen arındırılmış kurşun geçirmez bir tahmin motorudur.
 
@@ -12,7 +12,7 @@ Bu proje, basit bir istatistik modelinden ziyade; finansal piyasalardaki risk an
 * **Otonom Hata Toleransı (Fail-Safe):** Veri setinde hiç bulunmayan bir takım sorgulandığında sistem çökmez; ligin/turnuvanın "Global Ortalamalarını" çekerek tahmini güvenli bir şekilde tamamlar.
 * **Zaman Serisi Validasyonu (TimeSeriesSplit):** Modelin başarısı tek bir rastgele test setiyle değil, zamanın akışına uygun 5 farklı `Fold` üzerinden Macro F1 ve Log Loss metrikleriyle kanıtlanmıştır.
 
-## 📂 Proje Mimarisi
+##  Proje Mimarisi
 
 ```text
 WorldCup_AI/
